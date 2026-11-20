@@ -1,12 +1,12 @@
 # Hi, I'm Umut Ali Arslan 👋
 
-### Computer Engineering Student | ML/DL & AI Engineer
+### Computer Engineering Student | Data Science & AI Engineer
 
-I'm a Computer Engineering student passionate about **software engineering, artificial intelligence, and problem solving**.
+I'm a Computer Engineering student passionate about **Data science, artifical intelligence, and problem solving**.
 
 I enjoy learning by building real systems and understanding the fundamentals behind the technologies I use.
 
-Currently focused on **Machine learning, Deep Learning, Generative AI and software development**.
+Currently focused on **Data Science, Machine learning, Deep Learning, and Generative AI**.
 
 ---
 
@@ -103,11 +103,11 @@ C implementation of multiple community detection algorithms for weighted graphs.
 <tr>
 <td align="center" width="200">
 
-### 💻
+### 📊
 
-**Software Engineering**
+**Data Science**
 
-Building maintainable and practical software.
+Analysing data and developing solutions.
 
 </td>
 
